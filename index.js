@@ -71,7 +71,7 @@ bot.onText(/^\/start$/i, async (msg) => {
           {
             title: 'Acceso VIP Mensual (30 días) - Lishotwife',
             quantity: 1,
-            unit_price: 107,
+            unit_price: 150,
             currency_id: 'MXN'
           }
         ],
@@ -90,7 +90,7 @@ bot.onText(/^\/start$/i, async (msg) => {
 
     const welcomeMessage =
       `¡Hola, ${userName}! 🤖 Bienvenid(a).\n\n` +
-      `Para acceder al contenido exclusivo y al grupo privado por 30 días, realiza tu pago de $107 MXN (puedes pagar con tarjeta, transferencia o efectivo sin necesidad de cuenta de Mercado Pago).\n\n` +
+      `Para acceder al contenido exclusivo y al grupo privado por 30 días, realiza tu pago de $150 MXN (puedes pagar con tarjeta, transferencia o efectivo sin necesidad de cuenta de Mercado Pago).\n\n` +
       `Haz clic en el siguiente enlace seguro para pagar:\n${paymentUrl}`;
 
     await bot.sendMessage(chatId, welcomeMessage);
